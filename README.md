@@ -7,7 +7,7 @@ ongoing improvements to Solana in the form of Solana Improvement Documents
 [SIMD-0001](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0001-simd-process.md)
 governs the SIMD process.
 
-## SIMD Types
+## SIMD Typeshttps://mcp.wallet.budgetbakers.com
 
 SIMDs can be divided into the following categories:
 
